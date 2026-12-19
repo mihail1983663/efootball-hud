@@ -4,6 +4,29 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>P2P-матчи и eFootball Telemetry HUD — Панель на роутер для PS4, PS5 и Xbox</title>
+  <meta name="description" content="Веб-панель на роутере OpenWrt для eFootball на PS4, PS5 и Xbox: P2P-матчи, живой мониторинг пинга, автоподбор DNS из GitHub-пула и подключение прокси в 1 клик. Удалённая настройка от 1 000 ₽." />
+  <meta name="theme-color" content="#050914" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2322d3ee'/%3E%3Cstop offset='100%25' stop-color='%2334d399'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Arial,sans-serif' font-size='28' font-weight='900' fill='%23020617'%3EEF%3C/text%3E%3C/svg%3E" />
+  <link rel="canonical" href="https://mihail1983663.github.io/efootball-hud/" />
+
+  <!-- Open Graph / Telegram / VK -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:site_name" content="eFootball Telemetry HUD" />
+  <meta property="og:url" content="https://mihail1983663.github.io/efootball-hud/" />
+  <meta property="og:title" content="eFootball Telemetry HUD — P2P-матчи, DNS и прокси на OpenWrt" />
+  <meta property="og:description" content="Авторская панель для PS4, PS5 и Xbox прямо на роутере: P2P-матчи, мониторинг пинга LIVE, автоподбор DNS из GitHub-пула и прокси в 1 клик. Удалённая настройка от 1 000 ₽." />
+  <meta property="og:image" content="https://mihail1983663.github.io/efootball-hud/preview.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Панель eFootball Telemetry HUD v6.4.9 LITE на экране телефона" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="eFootball Telemetry HUD — P2P-матчи, DNS и прокси на OpenWrt" />
+  <meta name="twitter:description" content="Панель для PS4, PS5 и Xbox на роутере OpenWrt: P2P-матчи, пинг LIVE, автоподбор DNS и прокси с телефона. Удалённо от 1 000 ₽." />
+  <meta name="twitter:image" content="https://mihail1983663.github.io/efootball-hud/preview.jpg" />
   <style>
     :root {
       color-scheme: dark;
@@ -369,7 +392,7 @@
           <article class="glass-card feature-card" style="border-color: rgba(251, 191, 36, 0.4);">
             <div class="feat-icon" style="background: rgba(251, 191, 36, 0.16);">⚡</div>
             <h3>P2P-матчи и серверы на выбор</h3>
-            <p>Главный плюс P2P — игра идёт напрямую между приставками без далёких серверов: пинг с ближними соперниками падает в разы (45–60 ms вместо 110+), пропадает «кисель» и задержка отклика. При желании в 1 клик переключаетесь на AWS-серверы или прокси.</p>
+            <p>Главный плюс P2P — игра идёт напрямую между приставками без далёких серверов: при игре с ближними соперниками пинг может заметно снизиться, а отклик часто становится резче. При желании в 1 клик переключаетесь на AWS-серверы или прокси.</p>
           </article>
           <article class="glass-card feature-card">
             <div class="feat-icon">✅</div>
@@ -392,7 +415,7 @@
           <div class="sec-tag" style="color:var(--emerald)">Почему игроки выбирают режим P2P</div>
           <h3 style="font-size:20px;font-weight:800;color:#fff;margin-top:6px;">Главный плюс P2P-матчей помимо обычных серверов</h3>
           <p style="font-size:14px;color:#cbd5e1;margin-top:8px;">
-            В обычных матчах трафик идёт через удалённые европейские серверы (из-за чего пинг часто 100–130 ms и ощущается задержка). В режиме <strong>P2P</strong> соединение идёт <strong>напрямую между приставками</strong>: при поиске соперника из вашего региона или поблизости пинг снижается в разы, отклик становится максимально резким, а панель сразу показывает город соперника и статус <strong>«P2P МАТЧ ПОДТВЕРЖДЁН»</strong>.
+            В обычных матчах трафик идёт через удалённые серверы (из-за чего у игроков из отдалённых регионов пинг часто бывает высоким и ощущается задержка). В режиме <strong>P2P</strong> соединение идёт <strong>напрямую между приставками</strong>: при поиске соперника из вашего региона или поблизости пинг может заметно снизиться, а отклик часто становится резче. Панель сразу показывает регион соперника и статус <strong>«P2P МАТЧ ПОДТВЕРЖДЁН»</strong>.
           </p>
         </div>
       </div>
@@ -463,6 +486,7 @@
             <li><span class="req-num">1</span><span><strong>Только удалённая настройка.</strong> Готовые роутеры заранее не отправляю — важно, чтобы ваша приставка была подключена к роутеру в вашей сети и скрипт корректно определил её IP.</span></li>
             <li><span class="req-num">2</span><span><strong>Включённая консоль (PS4 / PS5 / Xbox)</strong> во время настройки, чтобы сразу проверить вход в eFootball и статус Open NAT.</span></li>
             <li><span class="req-num">3</span><span><strong>Компьютер или ноутбук</strong> для первичного подключения к роутеру (дальнейшая поддержка при тарифе «под ключ» идёт через Tailscale без AnyDesk).</span></li>
+            <li><span class="req-num">4</span><span><strong>Белый или серый IP — работают оба.</strong> Для Open NAT и максимального числа соперников в P2P предпочтительнее белый IP, но и с серым (CGNAT) P2P-соперников проверенно находит — просто их может быть чуть меньше. Режимы через серверы и прокси работают и с серым IP.</span></li>
           </ul>
         </div>
       </div>
@@ -515,7 +539,7 @@
               <ul class="check-list">
                 <li><span style="color:var(--emerald)">✓</span>Удалённая установка панели eFootball Telemetry HUD</li>
                 <li><span style="color:var(--emerald)">✓</span>Привязка скрипта к вашей приставке PS4 / PS5 / Xbox</li>
-                <li><span style="color:var(--emerald)">✓</span>Подключение обновляемого GitHub-пула DNS и настройка прокси</li>
+                <li><span style="color:var(--emerald)">✓</span>Подключение обновляемого GitHub-пула DNS и вашего прокси (при наличии)</li>
                 <li><span style="color:var(--emerald)">✓</span>Проверка входа в Konami и пинга в реальном матче</li>
                 <li><span style="color:var(--emerald)">✓</span>Дальнейшие обновления панели — бесплатно</li>
               </ul>
@@ -540,6 +564,9 @@
             <button type="button" data-select-tariff="Полная настройка под ключ (2 000 ₽)" class="btn btn-gold select-tariff-btn">Выбрать «под ключ» за 2 000 ₽</button>
           </div>
         </div>
+        <p style="font-size:12px;color:var(--muted);text-align:center;margin-top:16px;">
+          Оплата за настройку разовая. Сторонние платные прокси и VPN-подписки (если решите ими пользоваться) в стоимость не входят и оплачиваются отдельно.
+        </p>
       </div>
     </section>
 
@@ -600,6 +627,14 @@
           <div class="glass-card faq-item">
             <button type="button" class="faq-toggle"><span>Зачем ставится Tailscale в тарифе «под ключ»?</span><span class="faq-icon">+</span></button>
             <div class="faq-content">Tailscale позволяет мне быстро подключиться к вашему роутеру для обновления панели или решения сетевых вопросов — вам не придётся каждый раз включать компьютер и ставить AnyDesk.</div>
+          </div>
+          <div class="glass-card faq-item">
+            <button type="button" class="faq-toggle"><span>Нужен ли обязательно белый IP для P2P-матчей?</span><span class="faq-icon">+</span></button>
+            <div class="faq-content">Нет, проверено: с серым IP (CGNAT) соперников в P2P тоже ищет и матчи находятся — просто круг соперников может быть немного меньше, чем с белым IP. Белый IP даёт статус Open NAT и максимальный пул. Режимы через серверы и прокси работают на любом IP.</div>
+          </div>
+          <div class="glass-card faq-item">
+            <button type="button" class="faq-toggle"><span>Нужно ли платить каждый месяц? Прокси входит в цену?</span><span class="faq-icon">+</span></button>
+            <div class="faq-content">Нет, оплата за настройку разовая, а обновления панели бесплатны. Бесплатный обновляемый пул DNS уже подключён. Платные прокси или личные VPN-подписки (если захотите их использовать) в стоимость не входят — при необходимости вы оформляете их отдельно, а панель удобно подключает их в 3 слота.</div>
           </div>
           <div class="glass-card faq-item">
             <button type="button" class="faq-toggle"><span>Обновления панели потом платные?</span><span class="faq-icon">+</span></button>

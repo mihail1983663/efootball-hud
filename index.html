@@ -366,10 +366,10 @@
             <h3>Автоподбор DNS из GitHub-пула</h3>
             <p>Роутер сам находит рабочие бесплатные DNS из моего обновляемого списка на GitHub. Если адрес отвалился — кнопка «Починить» подтянет свежий.</p>
           </article>
-          <article class="glass-card feature-card">
-            <div class="feat-icon">⚡</div>
-            <h3>Прокси, P2P DNS и выбор региона</h3>
-            <p>3 слота под SOCKS5/HTTP прокси, гибридный P2P DNS без прокси, переключение режимов (AWS TCP / P2P) и замер пинга по странам Европы и Азии.</p>
+          <article class="glass-card feature-card" style="border-color: rgba(251, 191, 36, 0.4);">
+            <div class="feat-icon" style="background: rgba(251, 191, 36, 0.16);">⚡</div>
+            <h3>P2P-матчи и серверы на выбор</h3>
+            <p>Главный плюс P2P — игра идёт напрямую между приставками без далёких серверов: пинг с ближними соперниками падает в разы (45–60 ms вместо 110+), пропадает «кисель» и задержка отклика. При желании в 1 клик переключаетесь на AWS-серверы или прокси.</p>
           </article>
           <article class="glass-card feature-card">
             <div class="feat-icon">✅</div>
@@ -386,6 +386,14 @@
             <h3>На консоли ничего крутить не надо</h3>
             <p>Всё работает на уровне роутера. На PS4, PS5 или Xbox остаётся «DNS Авто» и «Прокси ВЫКЛ» — никаких ручных перенастроек геймпадом.</p>
           </article>
+        </div>
+
+        <div class="glass-card router-box" style="margin-top:20px; border-color: rgba(52, 211, 153, 0.35); background: linear-gradient(135deg, rgba(16, 185, 129, 0.10), rgba(15, 23, 42, 0.92));">
+          <div class="sec-tag" style="color:var(--emerald)">Почему игроки выбирают режим P2P</div>
+          <h3 style="font-size:20px;font-weight:800;color:#fff;margin-top:6px;">Главный плюс P2P-матчей помимо обычных серверов</h3>
+          <p style="font-size:14px;color:#cbd5e1;margin-top:8px;">
+            В обычных матчах трафик идёт через удалённые европейские серверы (из-за чего пинг часто 100–130 ms и ощущается задержка). В режиме <strong>P2P</strong> соединение идёт <strong>напрямую между приставками</strong>: при поиске соперника из вашего региона или поблизости пинг снижается в разы, отклик становится максимально резким, а панель сразу показывает город соперника и статус <strong>«P2P МАТЧ ПОДТВЕРЖДЁН»</strong>.
+          </p>
         </div>
       </div>
     </section>
@@ -456,6 +464,38 @@
             <li><span class="req-num">2</span><span><strong>Включённая консоль (PS4 / PS5 / Xbox)</strong> во время настройки, чтобы сразу проверить вход в eFootball и статус Open NAT.</span></li>
             <li><span class="req-num">3</span><span><strong>Компьютер или ноутбук</strong> для первичного подключения к роутеру (дальнейшая поддержка при тарифе «под ключ» идёт через Tailscale без AnyDesk).</span></li>
           </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="openwrt-bonus" style="padding-top: 8px;">
+      <div class="container">
+        <div class="glass-card router-box" style="border-color: rgba(34, 211, 238, 0.32);">
+          <div class="sec-tag" style="color:var(--cyan)">Больше, чем просто игра</div>
+          <h2 class="sec-title">Главные плюсы роутера на OpenWrt</h2>
+          <p style="font-size:14px;color:#cbd5e1;margin-top:8px;max-width:780px;">
+            В тарифе «под ключ» вы получаете не только игровую панель для eFootball, но и полноценный умный сетевой центр на базе OpenWrt для всех устройств дома (ТВ, телефоны, ПК и консоли).
+          </p>
+          <div class="grid-3" style="margin-top:18px;">
+            <div class="router-item" style="margin-top:0;">
+              <strong style="color:#fff">Гибкая маршрутизация для дома</strong>
+              <p style="font-size:13px;color:#cbd5e1;margin-top:6px;">
+                На роутере настраивается комфортная работа популярных видеосервисов, мессенджеров и приложений (YouTube, Telegram и др.) сразу на всю домашнюю сеть без лишних настроек на каждом устройстве.
+              </p>
+            </div>
+            <div class="router-item" style="margin-top:0;">
+              <strong style="color:#fff">Личные и бесплатные профили</strong>
+              <p style="font-size:13px;color:#cbd5e1;margin-top:6px;">
+                Поддерживаются как ваши платные подписки и личные серверы, так и доступные бесплатные конфигурации — можно подключить и проверить сразу после прошивки.
+              </p>
+            </div>
+            <div class="router-item" style="margin-top:0;">
+              <strong style="color:#fff">Честно про стабильность</strong>
+              <p style="font-size:13px;color:#cbd5e1;margin-top:6px;">
+                Бесплатные варианты хорошо подходят для пробы, но гарантировать долгий срок их работы невозможно — они зависят от сторонних узлов. Для максимальной стабильности лучше использовать личные подписки.
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
